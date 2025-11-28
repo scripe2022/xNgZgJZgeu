@@ -1,0 +1,8 @@
+[package]
+name = "karatsuba-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.9"
+clap = { version = "4", features = ["derive"] }
